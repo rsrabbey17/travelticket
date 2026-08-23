@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelTicket - Book Air, Bus & Train in Bangladesh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-route"></i>
+                <span>Travel<span class="logo-highlight">Ticket</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li class="nav-item"><a href="air.html" class="nav-link"><i class="fas fa-plane"></i> Air</a></li>
+                <li class="nav-item"><a href="bus.html" class="nav-link"><i class="fas fa-bus"></i> Bus</a></li>
+                <li class="nav-item"><a href="train.html" class="nav-link"><i class="fas fa-train"></i> Train</a></li>
+                <li class="nav-item"><a href="booking-history.html" class="nav-link"><i class="fas fa-history"></i> History</a></li>
+            </ul>
+            <div class="nav-right">
+                <span class="user-greeting" id="userGreeting"></span>
+                <button class="logout-btn" id="logoutBtn" onclick="logout()"><i class="fas fa-sign-out-alt"></i></button>
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Explore <span class="highlight">Bangladesh</span><br>Book Your Journey Today</h1>
+            <p class="hero-subtitle">Travel across Bangladesh with ease. Book air, bus, and train tickets for all major cities.</p>
+            <div class="hero-stats">
+                <div class="stat"><i class="fas fa-plane-departure"></i><span>50+ Air Routes</span></div>
+                <div class="stat"><i class="fas fa-bus"></i><span>500+ Bus Routes</span></div>
+                <div class="stat"><i class="fas fa-train"></i><span>200+ Train Routes</span></div>
+            </div>
+        </div>
+        <div class="hero-image"><i class="fas fa-map-marked-alt"></i></div>
+    </section>
+
+    <section class="travel-options">
+        <h2 class="section-title">Choose Your <span class="highlight">Travel Mode</span></h2>
+        <p class="section-subtitle">Select from our comprehensive travel options across Bangladesh</p>
+        <div class="options-grid">
+            <div class="option-card" onclick="location.href='air.html'">
+                <div class="card-icon air-icon"><i class="fas fa-plane"></i></div>
+                <h3>Air Travel</h3>
+                <p>Fly between major cities including Dhaka, Chittagong, Sylhet</p>
+                <button class="card-btn air-btn">Book Now <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="option-card" onclick="location.href='bus.html'">
+                <div class="card-icon bus-icon"><i class="fas fa-bus"></i></div>
+                <h3>Bus Travel</h3>
+                <p>Comfortable bus travel to all districts with major operators</p>
+                <button class="card-btn bus-btn">Book Now <i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="option-card" onclick="location.href='train.html'">
+                <div class="card-icon train-icon"><i class="fas fa-train"></i></div>
+                <h3>Train Travel</h3>
+                <p>Experience scenic train journeys across Bangladesh</p>
+                <button class="card-btn train-btn">Book Now <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">Why Choose <span class="highlight">Us</span></h2>
+        <div class="features-grid">
+            <div class="feature-item"><i class="fas fa-shield-alt"></i><h4>Secure Booking</h4><p>Your transactions are fully encrypted</p></div>
+            <div class="feature-item"><i class="fas fa-clock"></i><h4>24/7 Support</h4><p>We're always here to help</p></div>
+            <div class="feature-item"><i class="fas fa-tags"></i><h4>Best Prices</h4><p>Get the best deals in BDT</p></div>
+            <div class="feature-item"><i class="fas fa-mobile-alt"></i><h4>Easy Access</h4><p>Book anywhere, anytime</p></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-route"></i> TravelTicket</h3>
+                <p>Your trusted partner for travel across Bangladesh.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="air.html">Air Tickets</a></li>
+                    <li><a href="bus.html">Bus Tickets</a></li>
+                    <li><a href="train.html">Train Tickets</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +880 1XXX-XXXXXX</p>
+                <p><i class="fas fa-envelope"></i> support@travelticket.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 TravelTicket Bangladesh. All rights reserved.</p></div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
